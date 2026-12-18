@@ -1,5 +1,7 @@
-SAHFI is a music producer and DJ from Sarajevo.
+**SAHFI** is a Sarajevo-based DJ, music producer and audio engineer with a passion for electronic music and an appreciation for a wide spectrum of musical influences.
 
-Thanks to his parents, he was introduced to a large variety of musical genres early on in his life. This musical intellect he accumulated over the years is what helped him get into music production. Soon enough he was exposed to House music and fell head over heels in love with it.
+With a particular affinity for House and Indie Dance, his approach to DJing is driven by versatility and a willingness to experiment. Rather than confining himself to a particular sound, SAHFI adapts to the atmosphere of each event, blending different styles, tempos and moods into sets that balance groove, melody and energy. From deep and melodic selections to darker, more upbeat sounds, his focus remains on finding music that captivates the dancefloor.
 
-In his attempt to find his own style, he has experimented with various genres. Some of them including: House, Nu Disco, Progressive, Tech House, Melodic, EDM, Dubstep, Drum and Bass and others. He has played at numerous popular events and clubs in Sarajevo.
+As a producer, he takes a similarly exploratory approach, constantly experimenting with different genres and sounds. His catalogue includes a diverse range of original productions and remixes, including *We Will*, *Better Recognize* and his widely appreciated remix of Sexy Sushi's *Sex Appeal*.
+
+Beyond his own electronic music projects, SAHFI works professionally in audio production, with experience in recording, producing, mixing and mastering for bands and independent artists. He has performed at numerous clubs, venues and events across Bosnia and Herzegovina, including Sarajevo and Tuzla, steadily building his presence within the country's electronic music scene.
