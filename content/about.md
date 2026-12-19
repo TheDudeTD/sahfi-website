@@ -1,4 +1,4 @@
-**SAHFI** is a Sarajevo-based DJ, music producer and audio engineer with a passion for electronic music and an appreciation for a wide spectrum of musical influences.
+**SAHFI** is a Sarajevo-based music producer, DJ and audio engineer with a passion for electronic music and an appreciation for a wide spectrum of musical influences.
 
 With a particular affinity for House and Indie Dance, his approach to DJing is driven by versatility and a willingness to experiment. Rather than confining himself to a particular sound, SAHFI adapts to the atmosphere of each event, blending different styles, tempos and moods into sets that balance groove, melody and energy. From deep and melodic selections to darker, more upbeat sounds, his focus remains on finding music that captivates the dancefloor.
 
